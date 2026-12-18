@@ -14,7 +14,7 @@ export function getOpenRouter() {
       baseURL: "https://openrouter.ai/api/v1",
       apiKey,
       defaultHeaders: {
-        "HTTP-Referer": "http://mock-mentor-production.up.railway.app",
+        "HTTP-Referer": "https://mock-mentor-production-0059.up.railway.app/",
         "X-Title": "AI Interview App",
       },
     });
@@ -83,7 +83,7 @@ Rules:
   try {
     const openrouter = getOpenRouter();
     const completion = await openrouter.chat.completions.create({
-      model: "nvidia/nemotron-3-ultra-550b-a55b:free",
+      model: "nvidia/nemotron-3.5-super-vl:free",
 
       messages: [
         {
@@ -226,7 +226,7 @@ ${answer}
   try {
     const openrouter = getOpenRouter();
     const completion = await openrouter.chat.completions.create({
-      model: "nvidia/nemotron-3-super-120b-a12b:free",
+      model: "nvidia/nemotron-3.5-super-vl:free",
       messages: [
         {
           role: "system",
